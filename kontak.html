@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Kopi Kita</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css?v=4.7">
+</head>
+<body id="page-contact" class="page-with-nav-bottom">
+
+    <header class="page-header">
+        <div class="header-group-left">
+            <a href="index.html" class="back-btn" aria-label="Kembali ke halaman utama">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="M20 11H7.83l5.59-5.59L12 4l-8 8l8 8l1.41-1.41L7.83 13H20z"></path></svg>
+            </a>
+            <h1 class="page-header-title">Kontak Kami</h1>
+        </div>
+        <a href="keranjang.html" class="header-cart-icon" aria-label="Lihat Keranjang">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16" {...props}>
+                        <path fill="#000000" d="M2.5 2a.5.5 0 0 0 0 1h.246a.5.5 0 0 1 .48.363l1.586 5.55A1.5 1.5 0 0 0 6.254 10h4.569a1.5 1.5 0 0 0 1.393-.943l1.474-3.686A1 1 0 0 0 12.762 4H4.448l-.261-.912A1.5 1.5 0 0 0 2.746 2H2.5Zm3.274 6.637L4.734 5h8.027l-1.474 3.686a.5.5 0 0 1-.464.314H6.254a.5.5 0 0 1-.48-.363ZM6.5 14a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3Zm0-1a.5.5 0 1 1 0-1a.5.5 0 0 1 0 1Zm4 1a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3Zm0-1a.5.5 0 1 1 0-1a.5.5 0 0 1 0 1Z"></path>
+                    </svg>
+            <span class="cart-badge" id="header-cart-badge"></span>
+        </a>
+    </header>
+
+    <main class="container">
+        <div class="page-content">
+            <p>Ada pertanyaan atau masukan? Silakan isi form di bawah ini dan kami akan segera merespons Anda.</p>
+            
+            <form id="contact-form">
+                <div class="form-group">
+                    <label for="contact-name">Nama Anda</label>
+                    <input type="text" id="contact-name" name="name" placeholder="Masukkan nama lengkap" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-email">Email Anda</label>
+                    <input type="email" id="contact-email" name="email" placeholder="contoh@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="contact-message">Pesan Anda</label>
+                    <textarea id="contact-message" name="message" rows="6" placeholder="Tulis pesan Anda di sini..." required></textarea>
+                </div>
+                <button type="submit" class="btn-checkout" id="send-whatsapp-button">Kirim via WhatsApp</button>
+            </form>
+        </div>
+        <div id="toast-container"></div>
+    </main>
+
+    <nav class="nav-bottom">
+        <a href="index.html" class="nav-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 28 28">
+                <path fill="currentColor" d="M12.592 3.495a2.25 2.25 0 0 1 2.816 0l7.75 6.218A2.25 2.25 0 0 1 24 11.468v11.28a2.25 2.25 0 0 1-2.25 2.25h-3a2.25 2.25 0 0 1-2.25-2.25v-6a.75.75 0 0 0-.75-.75h-3.5a.75.75 0 0 0-.75.75v6a2.25 2.25 0 0 1-2.25 2.25h-3A2.25 2.25 0 0 1 4 22.749v-11.28c0-.682.31-1.328.842-1.755l7.75-6.218Zm1.877 1.17a.75.75 0 0 0-.938 0l-7.75 6.218a.75.75 0 0 0-.281.585v11.28c0 .415.336.75.75.75h3a.75.75 0 0 0 .75-.75v-6a2.25 2.25 0 0 1 2.25-2.25h3.5a2.25 2.25 0 0 1 2.25 2.25v6c0 .415.336.75.75.75h3a.75.75 0 0 0 .75-.75v-11.28a.75.75 0 0 0-.28-.585l-7.75-6.218Z"></path>
+            </svg>
+            <span>Home</span>
+        </a>
+        <a href="tentang.html" class="nav-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+                <path fill="currentColor" d="m11.068 13.87l-1.484 4.309c.284-.112.59-.179.915-.179c.243 0 .473.046.695.11l.805-2.339l1.256 3.647a2.5 2.5 0 0 1 1.182-1.174l-1.507-4.375c-.304-.884-1.558-.888-1.863 0zm9.744-8.508a2.265 2.265 0 0 0-2.961-1.184l-2.876 1.221Q15 5.203 15 5a3 3 0 1 0-5.974.399L6.15 4.178a2.265 2.265 0 0 0-2.96 1.184a2.24 2.24 0 0 0 1.18 2.954l3.634 1.542v3.701l-1.88 5.457a2.25 2.25 0 0 0 1.396 2.86c.325.112.657.138.977.103a2.48 2.48 0 0 1-.495-1.479l.004-.043a.75.75 0 0 1-.463-.952l1.893-5.497a1.3 1.3 0 0 0 .068-.407V9.692c0-.502-.3-.955-.762-1.151L4.957 6.934a.74.74 0 0 1-.391-.977a.765.765 0 0 1 .999-.399l4.97 2.11q.24.102.488.168q.462.161.978.163c.343 0 .67-.057.977-.163q.248-.067.488-.169l4.97-2.11a.766.766 0 0 1 1 .399a.74.74 0 0 1-.391.977l-3.78 1.605a1.25 1.25 0 0 0-.762 1.151v3.924q0 .21.068.407l1.386 4.024a2.495 2.495 0 0 1 2.004 2.062a2.2 2.2 0 0 0-.084-1.091l-1.874-5.443V9.855l3.628-1.54a2.24 2.24 0 0 0 1.18-2.953M12.53 6.403a2.25 2.25 0 0 1-1.063 0a1.5 1.5 0 1 1 1.064 0zM12 20.5a1.5 1.5 0 1 1-3.001-.001a1.5 1.5 0 0 1 3 .001m3.5 1.5a1.5 1.5 0 1 0-.001-3.001a1.5 1.5 0 0 0 0 3.001m5 0a1.5 1.5 0 1 0-.001-3.001a1.5 1.5 0 0 0 0 3.001"></path>
+            </svg>
+            <span>Tentang</span>
+        </a>
+        <a href="wishlist.html" class="nav-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 28 28">
+                <path fill="currentColor" d="M14.604 6.193a6.519 6.519 0 1 1 9.509 8.913l-9.58 9.672a.75.75 0 0 1-1.066 0l-9.58-9.672a6.518 6.518 0 0 1-.263-8.892c2.588-2.943 7.17-2.953 9.772-.021l.604.68l.604-.68Zm8.646 1.011a5.02 5.02 0 0 0-7.524-.016L14.56 8.501a.75.75 0 0 1-1.122 0l-1.165-1.313a5.02 5.02 0 1 0-7.321 6.863L14 23.184l9.047-9.133a5.019 5.019 0 0 0 .203-6.847Z"></path>
+            </svg>
+            <span>Wishlist</span>
+        </a>
+        <a href="kontak.html" class="nav-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 28 28">
+                <path fill="currentColor" d="M9.069 23.273A10.452 10.452 0 0 0 14 24.5c5.799 0 10.5-4.701 10.5-10.5S19.799 3.5 14 3.5S3.5 8.201 3.5 14c0 1.785.445 3.464 1.229 4.934a1.5 1.5 0 0 1 .12 1.116l-1.234 4.337l4.338-1.233a1.5 1.5 0 0 1 1.116.119ZM14 26a11.95 11.95 0 0 1-5.637-1.404l-4.77 1.357a1.25 1.25 0 0 1-1.544-1.544l1.356-4.77A11.95 11.95 0 0 1 2 14C2 7.373 7.373 2 14 2s12 5.373 12 12s-5.373 12-12 12ZM9.5 11.75a.75.75 0 0 1 .75-.75h7.5a.75.75 0 0 1 0 1.5h-7.5a.75.75 0 0 1-.75-.75Zm0 4.5a.75.75 0 0 1 .75-.75h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1-.75-.75Z"></path>
+            </svg>
+            <span>Kontak</span>
+        </a>
+    </nav>
+    
+    <script src="scripts.js?v=4.1"></script>
+</body>
+</html>

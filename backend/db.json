@@ -1,0 +1,32 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Kopi Flores Bajawa Natural Process",
+      "price": 95000,
+      "image": "https://placehold.co/300x300/6c757d/FFFFFF?text=Kopi+Flores",
+      "alt": "Kopi Flores Bajawa"
+    },
+    {
+      "id": 2,
+      "name": "Kopi Gayo Wine Specialty Grade",
+      "price": 125000,
+      "image": "https://placehold.co/300x300/adb5bd/FFFFFF?text=Kopi+Gayo",
+      "alt": "Kopi Gayo Wine"
+    },
+    {
+      "id": 3,
+      "name": "Kopi Ciwidey Honey Process",
+      "price": 88000,
+      "image": "https://placehold.co/300x300/6c757d/FFFFFF?text=Kopi+Ciwidey",
+      "alt": "Kopi Ciwidey"
+    },
+    {
+      "id": 4,
+      "name": "Kopi Kintamani Full Washed",
+      "price": 92000,
+      "image": "https://placehold.co/300x300/adb5bd/FFFFFF?text=Kopi+Kintamani",
+      "alt": "Kopi Kintamani"
+    }
+  ]
+}

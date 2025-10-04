@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Produk - Kopi Kita</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=4.7">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body id="page-detail">
+    <header class="page-header">
+        <div class="header-group-left">
+            <a href="index.html" class="back-btn" aria-label="Kembali ke halaman utama">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="currentColor" d="M20 11H7.83l5.59-5.59L12 4l-8 8l8 8l1.41-1.41L7.83 13H20z"></path></svg>
+            </a>
+            <h1 class="page-header-title">Detail Produk</h1>
+        </div>
+        <a href="keranjang.html" class="header-cart-icon" aria-label="Lihat Keranjang">
+            <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 16 16" {...props}>
+                        <path fill="#000000" d="M2.5 2a.5.5 0 0 0 0 1h.246a.5.5 0 0 1 .48.363l1.586 5.55A1.5 1.5 0 0 0 6.254 10h4.569a1.5 1.5 0 0 0 1.393-.943l1.474-3.686A1 1 0 0 0 12.762 4H4.448l-.261-.912A1.5 1.5 0 0 0 2.746 2H2.5Zm3.274 6.637L4.734 5h8.027l-1.474 3.686a.5.5 0 0 1-.464.314H6.254a.5.5 0 0 1-.48-.363ZM6.5 14a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3Zm0-1a.5.5 0 1 1 0-1a.5.5 0 0 1 0 1Zm4 1a1.5 1.5 0 1 0 0-3a1.5 1.5 0 0 0 0 3Zm0-1a.5.5 0 1 1 0-1a.5.5 0 0 1 0 1Z"></path>
+                    </svg>
+            <span class="cart-badge" id="header-cart-badge"></span>
+        </a>
+    </header>
+
+    <main class="container">
+        <div class="product-detail-layout">
+            <div class="product-image-container">
+                <img src="https://placehold.co/600x600/eeeeee/cccccc?text=Loading..." alt="Memuat gambar produk" id="product-image">
+            </div>
+
+            <div class="product-info-container">
+                <div class="product-title-header">
+                    <h1 class="product-title" id="product-title">Memuat...</h1>
+                    <button class="wishlist-btn" id="wishlist-btn" aria-label="Tambahkan ke Wishlist">
+                        <i class="fa-solid fa-heart"></i>
+                    </button>
+                </div>
+
+                <div class="price-wishlist-wrapper">
+                    <p class="product-price" id="product-price">Rp 0</p>
+                </div>
+
+                <div class="product-description">
+                    <h3>Deskripsi</h3>
+                    <p id="product-description">Deskripsi produk akan dimuat di sini oleh JavaScript.</p>
+                </div>
+                <div class="divider"></div>
+
+                <div class="product-options">
+                    <div class="option-group">
+                        <label for="grind-size">Pilih Ukuran Giling</label>
+                        <select name="grind-size" id="grind-size" class="option-dropdown">
+                            <option value="Biji Utuh">Biji Utuh (Whole Beans)</option>
+                            <option value="Kasar">Giling Kasar (Coarse)</option>
+                            <option value="Sedang">Giling Sedang (Medium)</option>
+                            <option value="Halus">Giling Halus (Fine)</option>
+                        </select>
+                    </div>
+                    <div class="option-group">
+                        <label>Pilih Berat</label>
+                        <div class="option-select" id="weight-options">
+                            <div class="option-item active" data-value="200g">200g</div>
+                            <div class="option-item" data-value="500g">500g</div>
+                            <div class="option-item" data-value="1kg">1kg</div>
+                        </div>
+                    </div>
+                    <div class="option-group">
+                        <label>Jumlah</label>
+                        <div class="quantity-selector">
+                            <button id="btn-minus" aria-label="Kurangi jumlah">-</button>
+                            <input type="number" id="quantity-input" value="1" min="1" aria-label="Jumlah item">
+                            <button id="btn-plus" aria-label="Tambah jumlah">+</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="cta-container" id="cta-container">
+                     <button class="btn-add-to-cart">Masukkan ke Keranjang</button>
+                </div>
+            </div>
+        </div>
+        
+        <div id="toast-container"></div>
+    </main>
+    
+    <script src="scripts.js?v=4.1"></script>
+</body>
+</html>
